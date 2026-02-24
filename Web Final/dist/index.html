@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Canonical domain redirect: venley.ai → www.venley.ai (client-side fallback) -->
+    <script>
+      if (location.hostname === "venley.ai") {
+        location.replace("https://www.venley.ai" + location.pathname + location.search + location.hash);
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Venley | Investigación jurídica de Venezuela con fuentes verificables</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="description" content="Venley es una plataforma legal para investigar derecho venezolano con metodología visible, trazabilidad documental y más de 1000 tratados con Venezuela en 120+ países contraparte.">
+    <meta name="author" content="Venley" />
+    <link rel="canonical" href="https://www.venley.ai/" />
+
+    <!-- Mobile-specific optimizations -->
+    <meta name="theme-color" content="#1a56db" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    
+    <!-- Preconnect to font origin for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://cdn.sanity.io" />
+    <link rel="preconnect" href="https://cdn.sanity.io" crossorigin />
+    
+    <!-- DNS prefetch for external resources -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.venley.ai/" />
+    <meta property="og:image" content="https://www.venley.ai/favicon.svg" />
+    <meta property="og:title" content="Venley | Investigación jurídica de Venezuela con fuentes verificables">
+    <meta property="og:description" content="Plataforma legal centrada en Venezuela con cobertura documental, metodología visible y gobernanza de claims para decisiones con respaldo.">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://www.venley.ai/favicon.svg" />
+    <meta name="twitter:title" content="Venley | Investigación jurídica de Venezuela con fuentes verificables">
+    <meta name="twitter:description" content="Plataforma legal centrada en Venezuela con cobertura documental, metodología visible y gobernanza de claims para decisiones con respaldo.">
+
+    <!-- JSON-LD Structured Data: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://www.venley.ai/#organization",
+      "name": "Venley",
+      "url": "https://www.venley.ai/",
+      "logo": "https://www.venley.ai/favicon.svg",
+      "description": "Venley es una plataforma legal para investigación jurídica centrada en Venezuela.",
+      "sameAs": [
+        "https://www.linkedin.com/company/venley-ai/",
+        "https://instagram.com/venley.ai",
+        "https://tiktok.com/@venley.ai"
+      ]
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "@id": "https://www.venley.ai/#software",
+      "name": "Venley",
+      "applicationCategory": "LegalService",
+      "operatingSystem": "Web",
+      "url": "https://www.venley.ai/",
+      "description": "Software legal SaaS centrado en Venezuela con acceso a Gaceta Oficial, jurisprudencia del TSJ, actos jurídicos y tratados vinculados con Venezuela.",
+      "featureList": [
+        "Búsqueda en Gaceta Oficial de Venezuela",
+        "Acceso a jurisprudencia del TSJ",
+        "Base de datos de actos jurídicos",
+        "Búsqueda avanzada con filtros",
+        "Más de 1000 tratados con Venezuela en más de 120 países",
+        "Sistema de Inteligencia Artificial Legal especializado con referencias verificables",
+        "Política de actualización diaria y continua",
+        "El precio no incluye IVA"
+      ],
+      "publisher": {
+        "@id": "https://www.venley.ai/#organization"
+      }
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://www.venley.ai/#website",
+      "name": "Venley",
+      "url": "https://www.venley.ai/",
+      "description": "Software legal para la investigación jurídica en Venezuela",
+      "publisher": {
+        "@id": "https://www.venley.ai/#organization"
+      }
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: DataCatalog -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "DataCatalog",
+      "@id": "https://www.venley.ai/#datacatalog",
+      "name": "Cobertura documental de Venley",
+      "url": "https://www.venley.ai/bases-de-datos",
+      "description": "Catálogo público de cobertura, metodología y gobernanza de datos jurídicos de Venley.",
+      "creator": {
+        "@id": "https://www.venley.ai/#organization"
+      }
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: Dataset (Tratados) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "@id": "https://www.venley.ai/#dataset-tratados",
+      "name": "Tratados y convenios vinculados con Venezuela",
+      "description": "Base documental de tratados bilaterales y multilaterales vinculados con Venezuela, navegable por país contraparte.",
+      "url": "https://www.venley.ai/productos/tratados-convenios",
+      "includedInDataCatalog": {
+        "@id": "https://www.venley.ai/#datacatalog"
+      },
+      "creator": {
+        "@id": "https://www.venley.ai/#organization"
+      },
+      "keywords": [
+        "tratados",
+        "convenios",
+        "Venezuela",
+        "derecho internacional"
+      ],
+      "measurementTechnique": [
+        "captura de fuentes verificables",
+        "normalización de metadatos",
+        "control de calidad editorial"
+      ]
+    }
+    </script>
+
+    <!-- JSON-LD Structured Data: Methodology WebPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.venley.ai/bases-de-datos#metodologia",
+      "url": "https://www.venley.ai/bases-de-datos#metodologia",
+      "name": "Metodología y calidad de datos de Venley",
+      "isPartOf": {
+        "@id": "https://www.venley.ai/#website"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "metodología de investigación legal"
+        },
+        {
+          "@type": "Thing",
+          "name": "gobernanza de claims"
+        },
+        {
+          "@type": "Thing",
+          "name": "gobernanza de IA legal especializada"
+        }
+      ]
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CkL0_NVR.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-T76tTdAv.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

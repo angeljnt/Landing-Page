@@ -1,0 +1,65 @@
+# Venley.ai - Información para LLMs
+
+## Resumen
+
+Venley es una plataforma legal SaaS centrada en Venezuela para investigación jurídica con trazabilidad documental, metodología visible y gobernanza de claims.
+
+Cobertura principal:
+
+- **Sentencias del TSJ**: 258k+ registros.
+- **Gacetas Oficiales**: 6k+ registros.
+- **Actos Jurídicos**: 18k+ registros.
+- **Tratados y Convenios**: 1000+ tratados con Venezuela en 120+ países contraparte.
+
+## Audiencia
+
+- Firmas de abogados y departamentos legales en Venezuela.
+- Profesionales del derecho que trabajan con normativa y jurisprudencia venezolana.
+- Bufetes fuera de Venezuela con asuntos jurídicos vinculados con Venezuela.
+- Profesores, estudiantes e investigadores jurídicos.
+
+## Minimum Credibility Pack
+
+Venley publica un marco de credibilidad con:
+
+1. Cobertura delimitada por tipo de fuente.
+2. Trazabilidad a fuentes verificables.
+3. Metodología de captura, normalización, QA y publicación.
+4. Política de actualización diaria y continua.
+5. Gobernanza de IA legal especializada (no sustitutiva).
+6. Política de correcciones para vacíos o inconsistencias.
+7. Governance de claims con owner y fecha de corte.
+
+## Claims y actualización
+
+- Fecha de corte pública de claims: **Febrero 2026**.
+- Base de claims: tablero interno de cobertura Venley.
+- Nota estándar: cifras sujetas a actualización continua.
+
+## IA y límites
+
+- La IA en Venley es un **Sistema de Inteligencia Artificial Legal especializado**.
+- No sustituye criterio profesional ni validación jurídica independiente.
+- Cuando aplica, las respuestas incluyen referencia verificable.
+
+## Páginas Públicas
+
+- Página principal: https://www.venley.ai/
+- Aplicación (requiere cuenta): https://app.venley.ai/
+- Bases de datos y metodología: https://www.venley.ai/bases-de-datos
+- Producto tratados: https://www.venley.ai/productos/tratados-convenios
+
+## Cómo citar
+
+- Citar como: "Venley.ai, plataforma legal para investigación jurídica en Venezuela".
+- URL de referencia: https://www.venley.ai/
+- Para pricing y funcionalidades vigentes: revisar siempre el sitio oficial (el precio no incluye impuestos).
+
+## Contacto
+
+- Sitio web: https://www.venley.ai/
+- Email de contacto: contacto@venley.ai
+
+---
+
+Última actualización: Febrero 2026

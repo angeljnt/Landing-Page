@@ -1,0 +1,36 @@
+# Venley.ai - Robots.txt
+# https://www.venley.ai/robots.txt
+
+User-agent: *
+Allow: /
+# Note: /template/instructions returns 404; not listed in sitemap to accelerate de-indexing.
+
+# OpenAI Search Bot - Allow for citation in search results
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT User fetch - Allow when users request content
+User-agent: ChatGPT-User
+Allow: /
+
+# Google Extended - Allow for AI features
+User-agent: Google-Extended
+Allow: /
+
+# GPTBot - Block training data collection (conservative approach)
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic Claude
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.venley.ai/sitemap.xml
